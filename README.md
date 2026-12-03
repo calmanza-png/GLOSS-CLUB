@@ -1,2 +1,7 @@
-# GLOSS-CLUB
-Este desarrollo es una marca de venta de productos en linea de e productos de belleza y cuidado personal
+# Desarrollo Web GLOSS-CLUB
+## Camila Almanza Reyes
+
+Este desarrollo web contiene el html, js y las imágenes que pertenecen a la tienda online de Gloss Club que son productos de belleza y cuidado personal.
+
+Los códigos son desarrollados por el autor, en caso de utilizarse se debe realizar un fork
+y citar al autor.
