@@ -293,7 +293,100 @@ button {
   transform: scale(1.25);
 }
 
-.GlossClub {
+/* Sección de productos Gloss Club */
+section {
+  padding: 4rem 0;
+}
+
+.section-productosglossclub {
+  text-align: center;
+  max-width: 1800px;
+  margin-bottom: 1rem;
+  padding: 2rem 2rem 1rem;
+}
+
+.section-productosglossclub h2 {
+  font-family: var(--font-title);
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 500;
+  letter-spacing: 3px;
+  margin: 0 0 1rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: #FFF8EF;
+  text-transform: uppercase;
+}
+
+.section-productosglossclub p {
+    font-family: var(--font-main);
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+  line-height: 1.8;
+  color: #D9CBD8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.category-bar {
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  width: fit-content;
+  max-width: 90%;
+  margin: 0 auto 3.5rem;
+  margin-bottom: 2rem;
+  padding: 0.4rem;
+  background: #FFF8EF;
+  border: 1px solid rgba(189, 166, 201, 0.55);
+  border-radius: 50px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 50px;
+  background: transparent;
+  color: #514253;
+  font-family: var(--font-main);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 250ms ease;
+}
+
+.category-pill i {
+  font-size: 0.95rem;
+  color: #A88EAF;
+  transition: all 250ms ease;
+}
+
+.category-pill:hover {
+  background: #BDA6C9;
+  color: #281F29;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 31, 41, 0.15);
+}
+
+.category-pill:hover i {
+  color: #281F29;
+}
+
+.category-pill.is-active {
+  background: #281F29;
+  color: #FFF8EF;
+  box-shadow: 0 4px 12px rgba(40, 31, 41, 0.2);
+}
+
+.footerglossclub {
   background-color: #F2E9E1 !important;
   color: #281F29;
   padding: 2rem 0 1rem;
@@ -405,6 +498,8 @@ button {
   font-weight: 700;
   letter-spacing: 0.5px;
   color: #D87998;
+  text-align: center;
+
 }
 
 .GlossClub .footer-grid,
