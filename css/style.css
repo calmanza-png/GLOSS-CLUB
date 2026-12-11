@@ -108,6 +108,62 @@ button {
   color: var(--rosa);
 }
 
+/*Boton carrito de compras y favoritos*/
+.cart-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 167, 197, 0.4);
+  background: var(--crema);
+  color: var(--vino);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 250ms ease;
+}
+
+
+.favoritos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--rosa);
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+  transition: all 250ms ease;
+}
+
+.cart-trigger:hover {
+  background: var(--lila);
+  color: var(--vino);
+  border-color: var(--lila);
+}
+
+.favoritos:hover {
+  color: #A85D83;
+  transform: scale(1.15);
+}
+
+.favoritos:hover {
+    color: #A85D83;
+}
+
+.cart-trigger__count {
+ min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--rosa);
+  color: var(--vino);
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
 
 /* Botón hamburguesa: se muestra solo en móvil. */
 .menu-toggle {
@@ -386,7 +442,7 @@ section {
   box-shadow: 0 4px 12px rgba(40, 31, 41, 0.2);
 }
 
-.footerglossclub {
+.footer-GlossClub {
   background-color: #F2E9E1 !important;
   color: #281F29;
   padding: 2rem 0 1rem;

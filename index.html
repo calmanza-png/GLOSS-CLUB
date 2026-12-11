@@ -24,108 +24,113 @@
 
 <!--========INICIO DEL BODY========-->
 <body>
-<!-- Encabezado / navegación principal -->
+  <!-- Encabezado / navegación principal -->
   <header class="site-header" id="glossclub">
     <a class="site-logo" href="#glossclub" aria-label="Ir al inicio">GLOSS<span>CLUB</span></a>
 
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="main-nav__link" href="#glossclub">Inicio</a>
-      <a class="main-nav__link" href="#productos">Productos</a>
+      <a class="main-nav__link" href="#menu">Productos</a>
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
-    <!-- Botón del menú para pantallas pequeñas -->
-    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
-      <span class="menu-toggle__line"></span>
-      <span class="menu-toggle__line"></span>
-    </button>
+    <!-- Botón para el carrito de compras -->
+   <div class="carro-box">
+      <a class="cart-trigger" aria-label="carro-fav">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+          
+                 <!-- boton para los favoritos -->
+    <button class="favoritos" id="favoritos" type="button" aria-label="lista de favoritos">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i>
+        </button>
+       </a>
+</div>
+
+    <!-- Menú desplegable móvil -->
+    <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+      <a href="#glossclub">Inicio</a>
+      <a href="#menu">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
   </header>
 
-  <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
-  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
-    <a href="#glossclub">Inicio</a>
-    <a href="#productos">Productos</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+  <!-- SECCIÓN PRINCIPAL -->
+  <main id="inicio-hero">
 
-  <!--SECCION PRINCIPAL-->
-
-  <!-- hero va a ser un carrusel de imagenes-->
-    <main id="inicio-hero">
-<!-- Inicio de la sección de carrusel -->
-<section id="lanzamientos" class="carousel-section container">
+    <!-- CARRUSEL DE IMÁGENES -->
+    <section id="lanzamientos" class="carousel-section container">
       <h2>THE GLOSS EDIT</h2>
 
-
-
-
       <div class="carousel" id="carousel">
+
         <div class="carousel-track" id="carouselTrack">
+
+          <!-- SKINCARE -->
           <div class="carousel-slide">
-            <img src="img/hero1.png" alt="Colección de skincare GLOSS CLUB">
-            <p class="carousel-caption">   SKINCARE — YOUR SKIN, YOUR RITUAL     </p>
+            <img src="img/1.jpg" alt="Colección de skincare GLOSS CLUB">
+            <p class="carousel-caption">SKINCARE — YOUR SKIN, YOUR RITUAL</p>
           </div>
 
-
+          <!-- MAQUILLAJE -->
           <div class="carousel-slide">
-            <img src="img/hero2.png" alt="Colección de maquillaje GLOSS CLUB">
-            <p class="carousel-caption">      MAKEUP — OWN YOUR COLOR      </p>
+            <img src="img/2.jpg" alt="Colección de maquillaje GLOSS CLUB">
+            <p class="carousel-caption">MAKEUP — OWN YOUR COLOR</p>
           </div>
 
-           <div class="carousel-slide">
-          <img src="img/hero3.png" alt="Colección de perfumes GLOSS CLUB">
-          <p class="carousel-caption">FRAGRANCE — LEAVE A LASTING IMPRESSION</p>
+          <!-- FRAGANCIAS -->
+          <div class="carousel-slide">
+            <img src="img/3.jpg" alt="Colección de perfumes GLOSS CLUB">
+            <p class="carousel-caption">FRAGRANCE — LEAVE A LASTING IMPRESSION</p>
+          </div>
+
         </div>
 
-
-
-
+        <!-- Botones del carrusel -->
         <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
         <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
 
-
+        <!-- Indicadores -->
         <div class="carousel-dots" id="carouselDots"></div>
-     
+
+      </div>
     </section>
 
-<!--SECCION DE LOS PRODUCTOS-->
-<section id="menu" class="productos container">
-  <div class="container">
-    <div class="section-productosglossclub">
+    <!-- SECCIÓN DE PRODUCTOS -->
+    <section id="menu" class="productos container">
+      <div class="container">
+        <div class="section-productosglossclub">
+          <h2>PRODUCTOS</h2>
+          <p>Descubre nuestra selección de skincare, maquillaje y fragancias para expresar tu estilo.</p>
+        </div>
+      </div>
 
-      <h2>PRODUCTOS</h2>
-      <p>Descubre nuestra selección de skincare, maquillaje y fragancias para expresar tu estilo.</p>
-
-    </div>
-  </div>
-
-  <!--CONTAINER DE LOS PRODUCTOS-->
-  <div class="category-bar" role="tablist" aria-label="Categorías de productos">
+      <!-- CATEGORÍAS DE PRODUCTOS -->
+      <div class="category-bar" role="tablist" aria-label="Categorías de productos">
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
           <i class="fa-solid fa-border-all" aria-hidden="true"></i> Todos
         </button>
+
         <button class="category-pill" type="button" data-category="skincare" role="tab" aria-selected="false">
-          <i class="fa-solid fa-droplet"></i> Skincare
+          <i class="fa-solid fa-droplet" aria-hidden="true"></i> Skincare
         </button>
+
         <button class="category-pill" type="button" data-category="maquillaje" role="tab" aria-selected="false">
           <i class="fa-solid fa-paintbrush" aria-hidden="true"></i> Maquillaje
         </button>
+
         <button class="category-pill" type="button" data-category="fragancias" role="tab" aria-selected="false">
           <i class="fa-solid fa-spray-can-sparkles" aria-hidden="true"></i> Fragancias
         </button>
       </div>
+    </section>
 
-</section>
-
-<!--CARRITO DE COMPRAS-->
-
-<!--PROMOCIONES-->
-
-<!--FOTOS DE COMO INICIAMOS Y COMO VAMOS-->
-
-
+    <!-- CARRITO DE COMPRAS -->
+    <!-- PROMOCIONES -->
+    <!-- FOTOS DE CÓMO INICIAMOS Y CÓMO VAMOS -->
 
   </main>
+</body>
 
   <!==============SECCION DEL FOOTER==================>
   <footer class="footer-GlossClub" id="contacto">
